@@ -1,0 +1,1 @@
+{"version":3,"file":"change-status.dto.js","sourceRoot":"","sources":["../../../src/tasks/dto/change-status.dto.ts"],"names":[],"mappings":";;;;;;;;;AAAA,OAAO,EAAE,MAAM,EAAE,UAAU,EAAE,MAAM,iBAAiB,CAAC;AACrD,OAAO,EAAE,UAAU,EAAE,MAAM,sBAAsB,CAAC;AAElD,MAAM,OAAO,eAAe;IAG1B,MAAM,CAAa;CACpB;AADC;IAFC,UAAU,EAAE;IACZ,MAAM,CAAC,UAAU,CAAC;;+CACA"}
